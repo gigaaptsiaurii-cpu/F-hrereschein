@@ -1,0 +1,7 @@
+{
+  "name": "Führerschein Mentor - Munich Edition",
+  "description": "A bilingual (German/Georgian) driving theory tutor for Germany, specifically tailored for the Munich context, featuring AI-powered explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
